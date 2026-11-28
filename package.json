@@ -1,0 +1,21 @@
+{
+  "name": "my-cli-tool",
+  "version": "1.0.0",
+  "private": true,
+  "description": "基于 Vue3 + Leaflet 的地图查询 Web 应用（本地账号登录/注册）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "vue": "^3.4.38",
+    "vue-router": "^4.4.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.1.2",
+    "vite": "^5.4.2"
+  }
+}
